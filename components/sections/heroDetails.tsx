@@ -101,7 +101,7 @@ export function HeroDetails() {
           </p>
 
           <div className="mt-8 flex w-full flex-col gap-3">
-            <Link href="tel:0724359992" className="w-full">
+            <Link href="tel:0724860105" className="w-full">
               <Button className="w-full rounded-md bg-yellow-500 px-7 py-6 text-base font-bold text-slate-900 shadow-lg hover:bg-yellow-400">
                 <Phone className="mr-2 h-5 w-5" />
                 Call Us

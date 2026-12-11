@@ -12,16 +12,17 @@ const tabs = [
 ]
 
 const residentialPlans = [
-  { name: 'Studio', price: 'KES 3,000 - 4,000' },
-  { name: '1 Bedroom', price: 'KES 4,000 - 5,000' },
-  { name: '2 Bedroom', price: 'KES 5,500 - 7,000' },
-  { name: '3 Bedroom', price: 'KES 7,000 - 8,500+' },
+  { name: 'Studio', price: 'KES 6,000 - 6,500' },
+  { name: '1 Bedroom', price: 'KES 6,500 - 7,000' },
+  { name: '2 Bedroom', price: 'KES 7,000 - 8,000' },
+  { name: '3 Bedroom', price: 'KES 8,000 - 9,000+' },
 ]
 
 const airbnbPlans = [
-  { name: 'Studio', daily: 'KES 700', monthly: 'KES 5,500' },
-  { name: '1 Bedroom', daily: 'KES 1,000', monthly: 'KES 6,500' },
-  { name: '2 Bedroom', daily: 'KES 1,400', monthly: 'KES 7,500' },
+  { name: 'Studio', daily: 'KES 850', monthly: 'KES 6,000' },
+  { name: '1 Bedroom', daily: 'KES 1,200', monthly: 'KES 7,000' },
+  { name: '2 Bedroom', daily: 'KES 1,600', monthly: 'KES 8,000' },
+  { name: '3 Bedroom', daily: 'KES 2,000', monthly: 'KES 9,000' },
 ]
 
 const addons = [
